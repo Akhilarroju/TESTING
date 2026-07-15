@@ -1,0 +1,7 @@
+.meta.json
+.onboarding_reports/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/

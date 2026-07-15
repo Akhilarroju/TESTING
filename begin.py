@@ -1,4 +1,5 @@
 def main():
+    input("Press Enter to continue...")
     print("Hello, World!")
 
 
