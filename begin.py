@@ -1,5 +1,9 @@
-def main():
-    print("Hello, World!")
+def build_message() -> str:
+    return "Hello, World!"
+
+
+def main() -> None:
+    print(build_message())
 
 
 if __name__ == "__main__":
